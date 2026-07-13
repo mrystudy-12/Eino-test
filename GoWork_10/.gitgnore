@@ -1,0 +1,32 @@
+# 1.【最重要】屏蔽密钥配置（必加，防止API密钥上传仓库）
+.env
+.env.dev
+.env.prod
+.env.*
+# 保留配置模板（自己新建.env.example提交git）
+!.env.example
+
+# 2.Go编译产物
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+.coverage.out
+
+# 3.IDE配置(Goland/IDEA、VSCode)
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+
+# 4.系统缓存文件
+.DS_Store
+
+# 5.日志、临时文件
+*.log
+tmp/
+runtime/
